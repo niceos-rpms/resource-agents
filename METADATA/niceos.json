@@ -1,0 +1,145 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:clusterlabs:resource-agents:*:*:*:*:*:*:*:*",
+      "reason": "github ClusterLabs/resource-agents"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:resource-agents:resource-agents:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "docbook-dtds",
+      "docbook-style-xsl",
+      "gcc",
+      "glib2-devel",
+      "libnet-devel",
+      "libqb-devel",
+      "libtool",
+      "libxslt",
+      "make",
+      "perl",
+      "perl-podlators",
+      "pkgconfig",
+      "python3-devel",
+      "systemd",
+      "which"
+    ],
+    "Obsoletes": [
+      "heartbeat-ldirectord <= 4.17.0",
+      "heartbeat-resources <= 4.17.0"
+    ],
+    "Provides": [
+      "heartbeat-ldirectord = 4.17.0",
+      "heartbeat-resources = 4.17.0"
+    ],
+    "Requires": [
+      "bash",
+      "coreutils",
+      "gawk",
+      "grep",
+      "iproute",
+      "ipvsadm",
+      "logrotate",
+      "lvm2",
+      "net-tools",
+      "perl",
+      "perl-MailTools",
+      "perl-Net-SSLeay",
+      "perl-libwww-perl",
+      "procps-ng",
+      "psmisc",
+      "sed",
+      "systemd",
+      "util-linux"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/resource-agents@4.17.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "786bf2475c860422a0f0915fd9724237dfd292b3ecfe2dcc764bc70cfb66cbb0",
+  "metadata_format": 2,
+  "package_dir": "resource-agents",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/resource-agents.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "resource-agents-4.17.0.tar.gz",
+        "gost12": "a3e212867563e568bb6b34012936246199d050e914b99768852e0547f5742ff8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "resource-agents-4.17.0.tar.gz",
+        "remote_url": null,
+        "sha256": "42fa1a0447ff59783466fb3fff1d050bd02be53a36eae829c3981886fffe807e",
+        "size": 930239,
+        "token": "resource-agents-4.17.0.tar.gz",
+        "wanted": "resource-agents-4.17.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.17.0-1",
+    "gost12": "558b6b1402c853e8338bfe3cac96a7e6044494b1d91f5d0c4c2ae3ce1437340c",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "resource-agents",
+    "preprocessed_sha256": "b6e4a644442caf0b1438944c851d249637b1e4d652851ba12dd36bf55f7fbd76",
+    "release": "1",
+    "sha256": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592",
+    "summary": "HA cluster resource agents",
+    "url": "https://github.com/ClusterLabs/resource-agents",
+    "version": "4.17.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "ClusterLabs/resource-agents"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

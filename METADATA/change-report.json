@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "resource-agents",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.17.0-1",
+        "old": "4.17.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "resource-agents",
+        "old": "resource-agents"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.17.0",
+        "old": "4.17.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "resource-agents-4.17.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592",
+      "exists_in_core": true,
+      "new_sha256": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592",
+      "old_lock_sha256": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592"
+    },
+    "spec_file": "resource-agents.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "resource-agents",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ClusterLabs/resource-agents"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "resource-agents",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "resource-agents"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.17.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "786bf2475c860422a0f0915fd9724237dfd292b3ecfe2dcc764bc70cfb66cbb0"
+        }
+      ],
+      "purl": "pkg:rpm/resource-agents@4.17.0-1",
+      "type": "library",
+      "version": "4.17.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42fa1a0447ff59783466fb3fff1d050bd02be53a36eae829c3981886fffe807e"
+        }
+      ],
+      "name": "resource-agents-4.17.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "resource-agents-4.17.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "resource-agents-4.17.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ClusterLabs/resource-agents"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "resource-agents",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "resource-agents"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.17.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "786bf2475c860422a0f0915fd9724237dfd292b3ecfe2dcc764bc70cfb66cbb0"
+        }
+      ],
+      "purl": "pkg:rpm/resource-agents@4.17.0-1",
+      "type": "library",
+      "version": "4.17.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

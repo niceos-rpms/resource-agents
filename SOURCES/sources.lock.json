@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "resource-agents-4.17.0.tar.gz",
+      "gost12": "a3e212867563e568bb6b34012936246199d050e914b99768852e0547f5742ff8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "resource-agents-4.17.0.tar.gz",
+      "remote_url": null,
+      "sha256": "42fa1a0447ff59783466fb3fff1d050bd02be53a36eae829c3981886fffe807e",
+      "size": 930239,
+      "token": "resource-agents-4.17.0.tar.gz",
+      "wanted": "resource-agents-4.17.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "resource-agents",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.17.0-1",
+    "name": "resource-agents",
+    "release": "1",
+    "version": "4.17.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "resource-agents.spec",
+    "gost12": "558b6b1402c853e8338bfe3cac96a7e6044494b1d91f5d0c4c2ae3ce1437340c",
+    "preprocessed_sha256": "b6e4a644442caf0b1438944c851d249637b1e4d652851ba12dd36bf55f7fbd76",
+    "sha256": "fb94987cfff514211ae8f5c6102311102c17455bfb5a477081b51011415dd592"
+  }
+}
